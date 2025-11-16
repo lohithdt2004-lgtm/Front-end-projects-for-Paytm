@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .q{
+            height: 90px;
+            width: 90px;
+            background-color: aqua;
+            border-radius: 50%;
+            top: 20px;
+        }
+        .search{
+            right: 10em;
+            display: inline-block;
+            position: absolute;
+            top: 40px;
+        }
+        .bel{
+            right: 3em;
+            top: 2em;
+            position: absolute;
+        }
+        .w{
+            
+            font-size: xx-large;
+            right: 41em;
+            position: absolute;
+        }
+        .e{
+            top: 15em;
+            position: absolute;
+            left: 6em;
+        }
+        .r{
+            top: 21em;
+            position: absolute;
+            left: 6em;
+        }
+        .t{
+            top: 15em;
+            position: absolute;
+            left: 32em;
+        }
+        .y{
+            top: 21em;
+            position: absolute;
+            left: 32em;
+        }
+        .u{
+            top: 15em;
+            position: absolute;
+            left: 62em;
+        }
+        .i{
+            top: 21em;
+            position: absolute;
+            left: 62em;
+        }
+        .o{
+            top: 15em;
+            position: absolute;
+            left: 91em;
+        }
+        .p{
+            top: 21em;
+            position: absolute;
+            left: 91em;
+        }
+        .a{
+            height: 300px;
+            width: 1500px;
+            background-color: rgb(218, 211, 211);
+            top: 25em;
+            position: absolute;
+            border-radius: 1%;
+            left: 6em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        .s{
+            top: 13em;
+            position: absolute;
+            font-size: xx-large;
+            left: 6em;
+        }
+        .d{
+            top: 28em;
+            position: absolute;
+            left: 90em;
+            color: rgb(150, 150, 224);
+        }
+        .f{
+            top: 33em;
+            position: absolute;
+            left: 9em;
+        }
+        .g{
+            top: 36em;
+            left: 150px;
+            position: absolute;
+        }
+        .h{
+            top: 38em;
+            left: 133px;
+            position: absolute;
+        }
+        .j{
+            top: 33em;
+            position: absolute;
+            left: 20em;
+        }
+        .k{
+            top: 36em;
+            left: 20em;
+            position: absolute;
+        }
+        .l{
+            top: 38em;
+            left: 20em;
+            position: absolute;
+        }
+        .z{
+            top: 33em;
+            position: absolute;
+            left: 30em;
+        }
+        .x{
+            top: 36em;
+            left: 30em;
+            position: absolute;
+        }
+        .c{
+            top: 38em;
+            left: 31em;
+            position: absolute;
+        }
+        .v{
+            top: 33em;
+            position: absolute;
+            left: 41em;
+        }
+        .b{
+            top: 36em;
+            left: 41em;
+            position: absolute;
+        }
+        .n{
+            top: 38em;
+            left: 41em;
+            position: absolute;
+        }
+        .m{
+            top: 33em;
+            position: absolute;
+            left: 53em;
+        }
+        #q{
+            top: 36em;
+            position: absolute;
+            left: 53em;
+        }
+        #w{
+            top: 38em;
+            left: 53em;
+            position: absolute;
+        }
+        #e{
+            top: 33em;
+            left: 65em;
+            position: absolute;
+        }
+        #r{
+            top: 36em;
+            position: absolute;
+            left: 65em;
+        }
+        #t{
+            top: 38em;
+            position: absolute;
+            left: 65em;
+        }
+        #y{
+            top: 33em;
+            left: 75em;
+            position: absolute;
+        }
+        #u{
+            top: 36em;
+            left: 75em;
+            position: absolute;
+        }
+        #i{
+            top: 38em;
+            position: absolute;
+            left: 75em;
+        }
+        #o{
+            top: 33em;
+            left: 87em;
+            position: absolute;
+        }
+        #p{
+            top: 36em;
+            left: 86em;
+            position: absolute;
+        }
+        #a{
+            top: 38em;
+            position: absolute;
+            left: 87em;
+        }
+        .lohith{
+            height: 80px;
+            width: 200px;
+            top: 20px;
+            position: absolute;
+            left: 25em;
+        }
+        .darshan{
+            height: 80px;
+            width: 200px;
+            top: 20px;
+            position: absolute;
+            left: 40em;
+        }
+        .sandeep{
+            height: 80px;
+            width: 200px;
+            top: 20px;
+            position: absolute;
+            left: 55em;
+        }
+        #ram{
+            height: 250px;
+            width: 800px;
+            background-color: rgb(218, 211, 211) ;
+            top: 47em;
+            left: 6em;
+            position: absolute;
+            border-radius: 2%;
+            box-shadow: 25px;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        
+        #raj{
+            height: 100px;
+            width: 600px;
+            background-color: rgb(218, 211, 211);
+            top: 47em;
+            position: absolute;
+            left: 62em;
+            border-radius: 2%;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #ramesh{
+            height: 100px;
+            width: 600px;
+            background-color: rgb(218, 211, 211);
+            top: 56em;
+            position: absolute;
+            left: 62em;
+            border-radius: 2%;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #z{
+            top: 24em;
+            position: absolute;
+            left: 12em;
+            font-size: xx-large;
+        }
+        #x{
+            top: 35em;
+            position: absolute;
+            left: 9em;
+            font-size: x-large;
+        }
+        #c{
+            top: 37em;
+            position: absolute;
+            left: 9em;
+            font-size: x-large;
+        }
+        #v{
+            top: 39em;
+            position: absolute;
+            left: 9em;
+            font-size: x-large;
+        }
+        #b{
+            top: 33em;
+            position: absolute;
+            left: 42em;
+            font-size: x-large;
+        }
+        #n{
+            top: 38em;
+            position: absolute;
+            left: 42em;
+            font-size: x-large;
+        }
+        #qq{
+            top: 60em;
+            position: absolute;
+            left: 51em;
+            border-image-width: 6em;
+        }
+        #ww{
+            top: 51em;
+            position: absolute;
+            left: 95em;
+        }
+        #ee{
+            top: 60em;
+            position: absolute;
+            left: 96em;
+        }
+        #rr{
+            height: 50px;
+            width: 16em;
+            background-color: rgb(218, 211, 211);
+            top: 65em;
+            position: absolute;
+            left: 6em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #tt{
+            height: 50px;
+            width: 15em;
+            background-color: rgb(218, 211, 211);
+            top: 65em;
+            position: absolute;
+            left: 23em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #yy{
+            height: 50px;
+            width: 14em;
+            background-color: rgb(218, 211, 211);
+            top: 65em;
+            position: absolute;
+            left: 39em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #uu{
+            height: 50px;
+            width: 15em;
+            background-color: rgb(218, 211, 211);
+            top: 65em;
+            position: absolute;
+            left: 54em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #ii{
+            height: 50px;
+            width: 14em;
+            background-color: rgb(218, 211, 211);
+            top: 65em;
+            position: absolute;
+            left: 70em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #ss{
+            height: 50px;
+            width: 15em;
+            background-color: rgb(218, 211, 211);
+            top: 65em;
+            position: absolute;
+            left: 85em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #pp{
+            top: 1066px;
+            position: absolute;
+            left: 7em;
+        }
+        #aa{
+            top: 1045px;
+            position: absolute;
+            left: 7em;
+            font-size: x-large;
+        }
+        #dd{
+            top: 1066px;
+            position: absolute;
+            left: 86em;
+        }
+        #ff{
+            top: 1060px;
+            position: absolute;
+            left: 88em;
+            
+        }    
+        #gg{
+            top: 1073px;
+            position: absolute;
+            left: 71em;
+        }
+        #hh{
+            top: 1055px;
+            position: absolute;
+            left: 75em;
+            
+
+        }
+        #jj{
+            top: 1068px;
+            position: absolute;
+            left: 55em;
+        }
+        #kk{
+            top: 1057px;
+            position: absolute;
+            left: 58em;
+            
+        }
+        #ll{
+            top: 1065px;
+            position: absolute;
+            left: 40em;
+        }
+        #zz{
+            top: 1055px;
+            position: absolute;
+            left: 43em;
+        }
+        #xx{
+            top: 1066px;
+            position: absolute;
+            left: 24em;
+        }
+        #cc{
+            top: 1060px;
+            position: absolute;
+            left: 27em;
+        }
+        .lohithdt{
+            height: 200px;
+            width: 730px;
+            background-color: rgb(218, 211, 211);
+            top: 71em;
+            position: absolute;
+            border-radius: 1%;
+            left: 6em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        .done{
+            height: 200px;
+            width: 730px;
+            background-color: rgb(218, 211, 211);
+            top: 71em;
+            position: absolute;
+            border-radius: 1%;
+            left: 55em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #qqq{
+            top: 36em;
+            position: absolute;
+            font-size: xx-large;
+            left: 5em;
+        }
+        #www{
+            top: 78em;
+            position: absolute;
+            left: 9em;
+        }
+        #eee{
+            top: 81em;
+            position: absolute;
+            left: 9em;
+        }
+        #rrr{
+            top: 78em;
+            position: absolute;
+            left: 21em;
+        }
+        #ttt{
+            top: 81em;
+            position: absolute;
+            left: 21em;
+        }
+        #yyy{
+            top: 78em;
+            position: absolute;
+            left: 31em;
+        }
+        #uuu{
+            top: 81em;
+            position: absolute;
+            left: 505px;
+        }
+        #iii{
+            top: 78em;
+            position: absolute;
+            left: 42em;
+        }
+        #ooo{
+            top: 81em;
+            position: absolute;
+            left: 675px;
+        }
+        #ppp{
+            top: 36em;
+            position: absolute;
+            font-size: xx-large;
+            left: 30em;
+        }
+        #aaa{
+            top: 78em;
+            position: absolute;
+            left: 60em;
+        }
+        #sss{
+            top: 81em;
+            position: absolute;
+            left: 60em;
+        }
+        #ddd{
+            top: 78em;
+            position: absolute;
+            left: 71em;
+        }
+        #fff{
+            top: 81em;
+            position: absolute;
+            left: 71em;
+        }
+        #ggg{
+            top: 78em;
+            position: absolute;
+            left: 82em;
+        }
+        #hhh{
+            top: 81em;
+            position: absolute;
+            left: 82em;
+        }
+        #jjj{
+            top: 78em;
+            position: absolute;
+            left: 92em;
+        }
+        #kkk{
+            top: 81em;
+            position: absolute;
+            left: 91em;
+        }
+        #lll{
+            height: 50px;
+            width: 19em;
+            background-color: rgb(218, 211, 211);
+            top: 85em;
+            position: absolute;
+            border-radius: 1%;
+            left: 31em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #zzz{
+            top: 87em;
+            position:absolute;
+            left: 32em;
+        }
+        #xxx{
+            top: 57em;
+            position: absolute;
+            left: 24em;
+            font-size: x-large;
+        }
+        #ccc{
+            height: 50px;
+            width: 19em;
+            background-color: rgb(218, 211, 211);
+            top: 85em;
+            position: absolute;
+            border-radius: 1%;
+            left: 55em;
+            border-bottom-left-radius: 1em;
+            border-top-left-radius: 1em;
+            border-bottom-right-radius: 1em;
+            border-top-right-radius: 1em;
+        }
+        #vvv{
+            top: 87em;
+            position:absolute;
+            left: 56em;
+        }
+        #bbb{
+            top: 57em;
+            position: absolute;
+            left: 39em;
+            font-size: x-large;
+        }
+        #nnn{
+            top: 90em;
+            position: absolute;
+            left: 6em;
+        }
+        #mmm{
+            top: 44em;
+            position: absolute;
+            font-size: xx-large;
+            left: 7em;
+        }
+        .qqq{
+            top: 99em;
+            position: absolute;
+            left: 6em;
+        }
+        .eee{
+            top: 99em;
+            position: absolute;
+            left: 22em;
+        }
+        .rrr{
+            top: 99em;
+            position: absolute;
+            left: 39em;
+        }
+        .ttt{
+            top: 99em;
+            position:absolute;
+            left: 56em;
+        }
+        .yyy{
+            top: 99em;
+            position:absolute;
+            left: 73em;
+        }
+        .www{
+            top: 99em;
+            position:absolute;
+            left: 89em;
+        }
+        #qqqq{
+            top: 47em;
+            position:absolute;
+            left: 4em;
+            font-size: xx-large;
+        }
+        #wwww{
+            top: 60em;
+            position: absolute;
+            font-size: xx-large;
+            left: 23em;
+        }
+        #eeee{
+            top: 1960px;
+            position: absolute;
+            font-size: xx-large;
+            left: 25em;
+        }
+        #rrrr{
+            top: 60em;
+            position: absolute;
+            font-size: xx-large;
+            left: 26em;
+        }
+        #tttt{
+            top: 124em;
+            position: absolute;
+            left: 44em;
+        }
+        #yyyy{
+            top: 126em;
+            position: absolute;
+            left: 46em;
+            color: blueviolet;
+        }
+        #uuuu{
+            top: 135em;
+            position: absolute;
+            left: 42em;
+        }
+    </style>
+</head>
+<body>
+    <p class="q"></p>
+    <img src="./WhatsApp Image 2025-10-24 at 20.37.02.jpeg" alt=""  class="search">
+    <img src="./WhatsApp Image 2025-10-24 at 20.37.01 (1).jpeg" alt="" class="bel">
+    <img src="./WhatsApp Image 2025-10-26 at 16.42.31.jpeg" alt="" class="lohith">
+    <img src="./WhatsApp Image 2025-10-26 at 16.53.09.jpeg" alt="" class="darshan">
+    <img src="./WhatsApp Image 2025-10-26 at 16.51.47.jpeg" alt="" class="sandeep">
+    <p class="w">UPI Money Transfer</p>
+    <img src="./WhatsApp Image 2025-10-24 at 20.37.01.jpeg" alt="" class="e">
+    <p class="r">Scan & Pay</p>
+    <img src="./WhatsApp Image 2025-10-24 at 20.37.00 (1).jpeg" alt="" class="t">
+    <p class="y">To mobile / Contact</p>
+    <img src="./WhatsApp Image 2025-10-24 at 20.37.00.jpeg" alt="" class="u">
+    <p class="i">To Bank / Self</p>
+    <img src="./WhatsApp Image 2025-10-24 at 20.36.59.jpeg" alt="" class="o">
+    <p class="p">Balance & History</p>
+    <p class="a"></p>
+    <p class="s">Recharge & Bills</p>
+    <p class="d">View More</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.13 (1).jpeg" alt="" class="f">
+    <p class="g">DTH</p>
+    <p class="h">Recharge</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.13.jpeg" alt="" class="j">
+    <p class="k">All Bill</p>
+    <p class="l">Payments</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.14 (1).jpeg" alt="" class="z">
+    <p class="x">Credit Card</p>
+    <p class="c">Bill</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.14 (2).jpeg" alt="" class="v">
+    <p class="b">Loan EMI</p>
+    <p class="n">Payments</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.14.jpeg" alt="" class="m">
+    <p id="q">Mobile</p>
+    <p id="w">Postpaid</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.15 (1).jpeg" alt="" id="e">
+    <p id="r">Mobile</p>
+    <p id="t">Recharge</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.15 (2).jpeg" alt="" id="y">
+    <p id="u">FASTag</p>
+    <p id="i">Recharge</p>
+    <img src="./WhatsApp Image 2025-10-26 at 13.16.15.jpeg" alt="" id="o">
+    <p id="p">Electricity</p>
+    <p id="a">Bill</p>
+    <hr>
+    <p id="ram"></p>
+    <p id="raj"></p>
+    <p id="ramesh"></p>
+    <p id="z">Paytm Money</p>
+    <p id="x">Invest in Stocks,</p>
+    <p id="c">Mutual Funds,</p>
+    <p id="v">ETFs and IPO</p>
+    <img src="./WhatsApp Image 2025-10-31 at 21.25.20 (1).jpeg" alt="" id="qq">
+    <p id="b">Save in Gold</p>
+    <img src="./WhatsApp Image 2025-10-31 at 21.25.20 (2).jpeg" alt="" id="ww">
+    <p id="n">What's New</p>
+    <img src="./WhatsApp Image 2025-10-31 at 21.25.20.jpeg" alt="" id="ee">
+    <p id="rr"></p>
+    <img src="./WhatsApp Image 2025-10-31 at 22.28.16 (4).jpeg" alt="" id="pp">
+    <p id="aa">Gold Coins: 2</p>
+    <p id="ss"></p>
+    <img src="./WhatsApp Image 2025-10-31 at 22.28.16.jpeg" alt="" id="dd">
+    <p id="ff">UPI ID: 9110865189@ptyes</p>
+    <p id="ii"></p>
+    <img src="./WhatsApp Image 2025-10-31 at 22.28.16 (1).jpeg" alt="" id="gg">
+    <p id="hh">Link RuPay CC</p>
+    <p id="uu"></p>
+    <img src="./WhatsApp Image 2025-10-31 at 22.28.16 (2).jpeg" alt="" id="jj">
+    <p id="kk">Cashback & Offers</p>
+    <p id="yy"></p>
+    <img src="./WhatsApp Image 2025-10-31 at 22.58.32.jpeg" alt="" id="ll">
+    <p id="zz">Receive Money</p>
+    <p id="tt"></p>
+    <img src="./WhatsApp Image 2025-10-31 at 22.28.16 (3).jpeg" alt="" id="xx">
+    <p id="cc">UPI Lite: The Activate</p>
+    <p class="lohithdt"></p>
+    <p class="done"></p>
+    <p id="qqq">Travel & Tickets</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.32.jpeg" alt="" id="www">
+    <p id="eee">Flight</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.31 (3).jpeg" alt="" id="rrr">
+    <p id="ttt">Train</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.31 (2).jpeg" alt="" id="yyy">
+    <p id="uuu">Bus</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.31 (1).jpeg" alt="" id="iii">
+    <p id="ooo">Hotels</p>
+    <p id="ppp">Loan, Insurance and stocks</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.30 (2).jpeg" alt="" id="aaa">
+    <p id="sss">loan</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.30 (1).jpeg" alt="" id="ddd">
+    <p id="fff">Insurance</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.29.jpeg" alt="" id="ggg">
+    <p id="hhh">Stocks</p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.30.jpeg" alt="" id="jjj">
+    <p id="kkk">Mutual Fund</p>
+    <p id="lll"></p>
+    
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.31.jpeg" alt="" id="zzz">
+    <p id="xxx">Namma Metro</p>
+    <p id="ccc"></p>
+    <img src="./WhatsApp Image 2025-11-01 at 12.15.30 (3).jpeg" alt="" id="vvv">
+    <p id="bbb">PNR Train Status</p>
+    <img src="./WhatsApp Image 2025-11-02 at 13.06.13 (1).jpeg" alt="" id="nnn">
+    <p id="mmm">google play Offers</p>
+    <img src="./WhatsApp Image 2025-11-02 at 13.06.12 (1).jpeg" alt="" class="qqq">
+    <img src="./WhatsApp Image 2025-11-02 at 13.34.00.jpeg" alt="" class="www">
+    <img src="./WhatsApp Image 2025-11-02 at 13.06.13 (2).jpeg" alt="" class="eee">
+    <img src="./WhatsApp Image 2025-11-02 at 13.06.13.jpeg" alt="" class="rrr">
+    <img src="./WhatsApp Image 2025-11-02 at 13.06.14 (1).jpeg" alt="" class="ttt">
+    <img src="./WhatsApp Image 2025-11-02 at 13.06.14.jpeg" alt="" class="yyy">
+    <p id="qqqq">Free Tools</p>
+    <p id="wwww">You</p>
+    <img src="./WhatsApp Image 2025-11-02 at 13.34.00 (2).jpeg" alt="" id="eeee">
+    <p id="rrrr">Paytm</p>
+    <p id="tttt">Your friends are going to love us too!</p>
+    <p id="yyyy">Refer & Win up to $125 --></p>
+    <img src="./WhatsApp Image 2025-11-02 at 13.34.00 (1).jpeg" alt="" id="uuuu">
+</body>
+</html>
